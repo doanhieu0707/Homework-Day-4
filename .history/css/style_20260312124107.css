@@ -1,0 +1,102 @@
+body {
+    background-color: gray;
+    font-family:
+        system-ui,
+        -apple-system,
+        BlinkMacSystemFont,
+        "Segoe UI",
+        Roboto,
+        Oxygen,
+        Ubuntu,
+        Cantarell,
+        "Fira Sans",
+        "Droid Sans",
+        "Helvetica Neue",
+        sans-serif;
+}
+
+.cv {
+    display: ;
+    max-width: 765px;
+    padding: 32px 0;
+    margin-left: auto;
+    margin-right: auto;
+    background-color: white;
+}
+
+.infor {
+    margin-left: 60px;
+    margin-right: 60px;
+}
+
+.heading-2 {
+    border-bottom: 2px solid #333;
+    padding-bottom: 6px;
+    font-weight: bold;
+}
+
+ul {
+    margin-left: 20px;
+    list-style-type: disc;
+}
+
+li::marker {
+    color: black;
+}
+
+.header p {
+    font-weight: 500;
+    margin-top: 8px;
+}
+
+.header {
+    text-align: center;
+}
+
+.heading-1 {
+    font-weight: bold;
+    font-size: larger;
+}
+
+.title {
+    display: flex;
+    justify-content: space-between;
+}
+
+.work {
+    margin-top: 28px;
+}
+
+.title {
+    margin-top: 12px;
+}
+
+ul {
+    margin-top: 16px;
+}
+
+span {
+    font-weight: bold;
+}
+
+ul li {
+    line-height: 20px;
+}
+
+.footer {
+    margin-top: 16px;
+}
+
+.footer .info {
+    border-bottom: 2px solid #333;
+    padding-bottom: 6px;
+    font-weight: bold;
+}
+
+.footer p {
+    margin-top: 16px;
+}
+
+.footer span {
+    font-weight: bold;
+}

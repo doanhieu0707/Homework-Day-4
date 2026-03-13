@@ -1,0 +1,69 @@
+body {
+    background-color: gray;
+    font-family:
+        system-ui,
+        -apple-system,
+        BlinkMacSystemFont,
+        "Segoe UI",
+        Roboto,
+        Oxygen,
+        Ubuntu,
+        Cantarell,
+        "Fira Sans",
+        "Droid Sans",
+        "Helvetica Neue",
+        sans-serif;
+}
+
+.cv {
+    max-width: 765px;
+    padding: 32px 0;
+    margin-left: auto;
+    margin-right: auto;
+    background-color: white;
+}
+
+.infor {
+    margin-left: 60px;
+    margin-right: 60px;
+}
+
+.heading-2 {
+    border-bottom: 1px solid #333;
+    padding-bottom: 6px;
+    font-weight: bold;
+}
+
+ul {
+    margin-left: 20px;
+    list-style-type: disc;
+}
+
+li::marker {
+    color: black;
+}
+
+p {
+    font-weight: 500;
+}
+
+.header {
+    text-align: center;
+}
+
+.heading-1 {
+    font-weight: bold;
+    font-size: larger;
+}
+
+.title {
+    display: flex;
+    justify-content: space-between;
+}
+
+.work {
+    margin-top: 28px;
+}
+
+title
+

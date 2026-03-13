@@ -1,0 +1,9 @@
+body {
+    background-color: gray;
+}
+
+.cv {
+    max-width: 765px;
+    margin: 32px 20px;
+    background-color: white;
+}

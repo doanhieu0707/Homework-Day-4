@@ -1,0 +1,12 @@
+body {
+    background-color: gray;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Fira Sans", "Droid Sans", "Helvetica Neue", sans-serif;
+}
+
+.cv {
+    max-width: 765px;
+    padding: 32px 0;
+    margin-left: auto;
+    ma
+    background-color: white;
+}
